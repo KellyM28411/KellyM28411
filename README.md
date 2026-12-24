@@ -1,16 +1,33 @@
-## Hi there 👋
+# Sup, I'm KellyM28411
 
-<!--
-**KellyM28411/KellyM28411** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Writing software, learning in public. Security engineer.
 
-Here are some ideas to get you started:
+> Programmer by day, tinkerer by night. | Hobbyist developer · Swift · learning Russian 🌌
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Daily drivers
+
+- Python, Rust & WebAssembly, Lua, R, Python & Flask, Ruby
+
+### Currently
+
+- 🔨 Building a notes app
+- 🧪 Exploring distributed systems
+- 📚 Learning Rust and Dart
+
+### A few things about me
+
+- 🌱 Learning Danish and Arabic
+- 📍 Based in Princeton USA
+- 🔭 Currently building a local-first app
+- 💬 Ask me about debugging
+
+### Things I'm into
+
+- databases
+- automation
+
+_Cheers!_
+
+---
+
+_There are only two hard things in computer science: cache invalidation and naming things. — Phil Karlton_
